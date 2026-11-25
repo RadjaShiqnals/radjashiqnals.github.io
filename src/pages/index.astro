@@ -1,6 +1,6 @@
 ---
 import "../styles/global.css";
-import { DesktopEnv } from "../components/desktop/DesktopEnv";
+import Main from "@/components/Main.astro";
 ---
 
 <!doctype html>
@@ -20,6 +20,6 @@ import { DesktopEnv } from "../components/desktop/DesktopEnv";
     <meta name="theme-color" content="#07090e" />
   </head>
   <body class="bg-[#07090e] text-slate-100 overflow-hidden select-none">
-    <DesktopEnv client:only="react" />
+    <Main />
   </body>
 </html>
