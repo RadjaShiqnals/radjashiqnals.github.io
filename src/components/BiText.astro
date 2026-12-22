@@ -1,0 +1,14 @@
+---
+export interface BiString {
+  id: string;
+  en: string;
+}
+
+interface Props {
+  text: BiString;
+}
+
+const { text } = Astro.props;
+---
+
+<span class="lang-id">{text.id}</span><span class="lang-en">{text.en}</span>
