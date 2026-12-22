@@ -1,0 +1,117 @@
+---
+import { Sun, Moon, Menu, X, Play, Pause } from '@lucide/astro';
+import { profile, ui } from '../data/portfolio';
+import BiText from './BiText.astro';
+
+const navLinks = [
+  { id: 'projects', label: ui.nav.projects, href: '#projects' },
+  { id: 'experience', label: ui.nav.experience, href: '#experience' },
+  { id: 'certificates', label: ui.nav.certificates, href: '#certificates' },
+  { id: 'stack', label: ui.nav.stack, href: '#stack' },
+  { id: 'contact', label: ui.nav.contact, href: '#contact' },
+];
+---
+
+<header id="site-header" class="site-header sticky top-0 z-40" data-scrolled="false">
+  <div class="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
+    <a
+      href="#top"
+      aria-label={profile.name}
+      class="group relative inline-flex items-center pb-1 font-display text-base font-bold tracking-[0.08em] text-[var(--fg)] transition-opacity duration-200 ease-in-out hover:opacity-85"
+    >
+      <span>{profile.monogram}</span>
+      <span
+        class="absolute bottom-0 left-0 h-[2px] w-full bg-[var(--accent-soft)] transition-all duration-250 ease-in-out group-hover:bg-[var(--accent)]"
+        aria-hidden="true"
+      ></span>
+    </a>
+
+    <nav class="hidden md:flex items-center gap-7" aria-label="Primary navigation">
+      {navLinks.map((link) => (
+        <a
+          href={link.href}
+          data-section-link={link.id}
+          class="nav-link font-mono text-xs uppercase tracking-[0.12em]"
+        >
+          <BiText text={link.label} />
+        </a>
+      ))}
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <button
+        type="button"
+        id="lang-toggle"
+        aria-label="Switch language"
+        title="Ganti bahasa / Switch language"
+        class="inline-flex h-10 min-w-[44px] cursor-pointer items-center justify-center rounded-[2px] border border-[var(--border)] bg-[var(--surface)] px-2.5 font-mono text-[11px] font-medium uppercase tracking-wider text-[var(--fg)] transition-colors duration-250 ease-in-out hover:border-[var(--border-strong)] hover:bg-[var(--surface-hover)] sm:h-9"
+      >
+        <span data-lang-label>ID</span>
+      </button>
+
+      <button
+        type="button"
+        id="motion-toggle"
+        aria-pressed="true"
+        aria-label="Toggle animations"
+        title="Animasi On/Off / Motion On/Off"
+        class="inline-flex h-10 cursor-pointer items-center gap-1.5 rounded-[2px] border border-[var(--border)] bg-[var(--surface)] px-2.5 text-[var(--fg)] transition-colors duration-250 ease-in-out hover:border-[var(--border-strong)] hover:bg-[var(--surface-hover)] sm:h-9"
+      >
+        <Play class="h-3.5 w-3.5 text-[var(--accent-soft)]" data-motion-play />
+        <Pause class="hidden h-3.5 w-3.5 text-[var(--muted)]" data-motion-pause />
+        <span class="hidden sm:inline font-mono text-[10px] uppercase tracking-wider">Motion</span>
+        <span
+          class="h-1.5 w-1.5 rounded-full bg-[var(--accent-soft)] transition-colors duration-200 ease-in-out"
+          data-motion-dot
+          aria-hidden="true"
+        ></span>
+      </button>
+
+      <button
+        type="button"
+        id="theme-toggle"
+        aria-label="Toggle dark or light theme"
+        class="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-[2px] border border-[var(--border)] bg-[var(--surface)] text-[var(--fg)] transition-colors duration-250 ease-in-out hover:border-[var(--border-strong)] hover:bg-[var(--surface-hover)] sm:h-9 sm:w-9"
+      >
+        <Sun class="hidden h-4 w-4 dark:block" />
+        <Moon class="block h-4 w-4 dark:hidden" />
+      </button>
+
+      <button
+        type="button"
+        id="mobile-menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        class="inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-[2px] border border-[var(--border)] bg-[var(--surface)] text-[var(--fg)] transition-colors duration-250 ease-in-out hover:border-[var(--border-strong)] hover:bg-[var(--surface-hover)] md:hidden"
+      >
+        <span class="relative h-4 w-4">
+          <Menu class="menu-icon menu-icon--open h-4 w-4" />
+          <X class="menu-icon menu-icon--close h-4 w-4" />
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <div
+    id="mobile-nav"
+    class="mobile-drawer bg-[var(--bg)] md:hidden"
+    data-open="false"
+    inert
+  >
+    <div class="mobile-drawer-inner">
+      <nav class="flex flex-col px-6 py-4" aria-label="Mobile navigation">
+        {navLinks.map((link, idx) => (
+          <a
+            href={link.href}
+            data-mobile-link
+            style={`--item-delay: ${idx * 40}ms`}
+            class="mobile-drawer-link border-b border-[var(--border)] py-3 font-mono text-xs uppercase tracking-[0.12em] text-[var(--muted)] last:border-b-0 hover:text-[var(--fg)]"
+          >
+            <BiText text={link.label} />
+          </a>
+        ))}
+      </nav>
+    </div>
+  </div>
+</header>
