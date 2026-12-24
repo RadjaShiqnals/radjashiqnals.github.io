@@ -12,7 +12,7 @@ interface Props {
 }
 
 const {
-  title = `${profile.name} | Full-Stack Web Developer`,
+  title = `${profile.name} | Software Engineer & Fullstack Web Developer`,
   description = profile.tagline.en,
 } = Astro.props;
 
@@ -21,6 +21,7 @@ const jsonLd = {
   '@type': 'Person',
   name: profile.name,
   jobTitle: profile.role.en,
+  email: `mailto:${profile.email}`,
   worksFor: {
     '@type': 'Organization',
     name: profile.company,
@@ -28,12 +29,12 @@ const jsonLd = {
   },
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Malang',
+    addressLocality: 'Probolinggo',
     addressRegion: 'East Java',
     addressCountry: 'ID',
   },
   url: 'https://radjashiqnals.github.io/',
-  sameAs: profile.socials.map((s) => s.href),
+  sameAs: profile.contacts.filter((c) => c.external && c.label !== 'Portfolio').map((s) => s.href),
 };
 ---
 

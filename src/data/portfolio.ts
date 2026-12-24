@@ -29,49 +29,84 @@ export const profile = {
   monogram: 'RGS',
   handle: '@RadjaShiqnals',
   role: {
-    id: 'Full-Stack Web Developer & Tech Lead',
-    en: 'Full-Stack Web Developer & Tech Lead',
+    id: 'Software Engineer, Fullstack Web Developer',
+    en: 'Software Engineer, Fullstack Web Developer',
   } satisfies BiString,
   company: 'SIDIGS',
   companyUrl: 'https://sidigs.com',
+  email: 'radjagentasaputra@gmail.com',
+  phone: '+62 812-7682-8568',
+  phoneHref: 'tel:+6281276828568',
   location: {
-    id: 'Malang & Probolinggo, Jawa Timur',
-    en: 'Malang & Probolinggo, East Java',
+    id: 'Probolinggo, Indonesia',
+    en: 'Indonesia (Remote, UTC+7)',
   } satisfies BiString,
   availability: {
-    id: 'Terbuka untuk kolaborasi proyek',
-    en: 'Open to project collaborations',
+    id: 'Terbuka untuk kerja remote full time',
+    en: 'Open to full time remote roles',
   } satisfies BiString,
   tagline: {
-    id: 'Full-Stack Web Developer di SIDIGS. Ngerjain aplikasi web pakai Laravel, Vue 3, dan Astro.',
-    en: 'Full-Stack Web Developer at SIDIGS building web apps with Laravel, Vue 3, and Astro.',
+    id: 'Web Developer dan Software Engineer dengan pengalaman 2,5+ tahun membangun aplikasi web produksi.',
+    en: 'Fullstack Web Developer and Software Engineer with 2.5+ years building production web apps.',
   } satisfies BiString,
   bio: {
-    id: 'Saya Radja Genta Saputra, Full-Stack Web Developer & Tech Lead di SIDIGS, lulusan SMK Telkom Malang. Sehari-hari ngerjain aplikasi web sekolah pakai Laravel, Vue 3, dan MySQL, lalu pakai Astro kalau butuh web statis yang ringan. Untuk harian, saya pakai Linux (CachyOS) dan Neovim.',
-    en: 'I am Radja Genta Saputra, a Full-Stack Web Developer and Tech Lead at SIDIGS and an SMK Telkom Malang graduate. Day to day I build school management web apps with Laravel, Vue 3, and MySQL, and use Astro for light static sites. My daily setup is Linux (CachyOS) with Neovim.',
+    id: 'Web Developer dan Software Engineer dengan pengalaman 2,5+ tahun membangun aplikasi web produksi memakai Laravel, Next.js, React, dan Vue.js. Mulai dari magang lalu direkrut penuh waktu, terbiasa kerja mandiri secara remote dengan fokus ke kode yang rapi, database stabil, dan fitur yang langsung kepakai.',
+    en: 'Fullstack Web Developer and Software Engineer with 2.5+ years of experience building production web apps using Laravel, Next.js, React, and Vue.js. Started as an intern and got hired full time. Comfortable working independently in remote teams, with a practical focus on clean code, stable databases, and shipping useful features.',
   } satisfies BiString,
   portrait: profileImg,
   qris: qrisImg,
-  socials: [
+  cv: [
+    {
+      code: 'ID',
+      label: 'Bahasa Indonesia',
+      filename: 'CVRadjaGentaSaputraID.pdf',
+      href: '/cv/CVRadjaGentaSaputraID.pdf',
+      note: {
+        id: 'Versi Bahasa Indonesia (1 halaman PDF)',
+        en: 'Indonesian version (1 page PDF)',
+      } satisfies BiString,
+    },
+    {
+      code: 'EN',
+      label: 'English',
+      filename: 'CVRadjaGentaSaputraEN.pdf',
+      href: '/cv/CVRadjaGentaSaputraEN.pdf',
+      note: {
+        id: 'Versi Bahasa Inggris / Internasional (1 halaman PDF)',
+        en: 'English / International version (1 page PDF)',
+      } satisfies BiString,
+    },
+  ],
+  contacts: [
+    {
+      label: 'Email',
+      handle: 'radjagentasaputra@gmail.com',
+      href: 'mailto:radjagentasaputra@gmail.com',
+      external: false,
+    },
+    {
+      label: 'Phone',
+      handle: '+62 812-7682-8568',
+      href: 'tel:+6281276828568',
+      external: false,
+    },
     {
       label: 'GitHub',
       handle: 'github.com/RadjaShiqnals',
       href: 'https://github.com/RadjaShiqnals',
+      external: true,
     },
     {
       label: 'LinkedIn',
-      handle: 'in/radja-genta-saputra',
+      handle: 'linkedin.com/in/radja-genta-saputra',
       href: 'https://www.linkedin.com/in/radja-genta-saputra/',
+      external: true,
     },
     {
-      label: 'X / Twitter',
-      handle: '@RadjaShiqnals',
-      href: 'https://x.com/RadjaShiqnals',
-    },
-    {
-      label: 'Instagram',
-      handle: '@radjashiqnals',
-      href: 'https://www.instagram.com/radjashiqnals/',
+      label: 'Portfolio',
+      handle: 'radjashiqnals.github.io',
+      href: 'https://radjashiqnals.github.io/',
+      external: true,
     },
   ],
   support: {
@@ -90,24 +125,36 @@ export const ui = {
   },
   hero: {
     ctaProjects: { id: 'Lihat Proyek', en: 'View Projects' },
-    ctaCerts: { id: 'Sertifikat', en: 'Certificates' },
+    ctaCv: { id: 'Unduh CV (ID / EN)', en: 'Download CV (ID / EN)' },
     ctaContact: { id: 'Kontak', en: 'Contact' },
-    statTimelineLabel: { id: 'Linimasa', en: 'Timeline' },
-    statTimelineValue: { id: 'Sejak 2020', en: 'Since 2020' },
+    statExpLabel: { id: 'Pengalaman', en: 'Experience' },
+    statExpValue: { id: '2,5+ Tahun', en: '2.5+ Years' },
     statFocusLabel: { id: 'Fokus', en: 'Focus' },
-    statWorkLabel: { id: 'Proyek Pilihan', en: 'Selected Work' },
-    statWorkValue: { id: '3 Proyek', en: '3 Projects' },
+    statProdLabel: { id: 'Produksi', en: 'Production' },
+    statProdValue: { id: '1.300+ Commit', en: '1,300+ Commits' },
     statCertsLabel: { id: 'Sertifikasi', en: 'Credentials' },
     statCertsValue: { id: '6 Sertifikat', en: '6 Certificates' },
+  },
+  cvModal: {
+    eyebrow: { id: 'Curriculum Vitae', en: 'Curriculum Vitae' },
+    title: { id: 'Pilih Versi CV', en: 'Choose CV Version' },
+    desc: {
+      id: 'Bebas pilih versi Bahasa Indonesia atau English sesuai kebutuhan Anda.',
+      en: 'Pick either the Indonesian or English version regardless of your current site language.',
+    },
+    openBtn: { id: 'Buka PDF', en: 'Open PDF' },
+    downloadBtn: { id: 'Unduh', en: 'Download' },
   },
   projects: {
     eyebrow: { id: '01 / Proyek Pilihan', en: '01 / Selected Work' },
     heading: { id: 'Proyek yang sudah jalan.', en: 'Projects I have built.' },
+    archiveLabel: { id: 'Arsip Proyek', en: 'Archived Projects' },
     galleryBtn: { id: 'Galeri', en: 'Gallery' },
   },
   experience: {
     eyebrow: { id: '02 / Perjalanan', en: '02 / Journey' },
     heading: { id: 'Pengalaman & Pendidikan.', en: 'Experience & Education.' },
+    atWord: { id: 'di', en: 'at' },
   },
   certificates: {
     eyebrow: { id: '03 / Sertifikasi', en: '03 / Credentials' },
@@ -126,8 +173,8 @@ export const ui = {
     headingTop: { id: 'Mau diskusi atau', en: 'Want to talk or' },
     headingAccent: { id: 'kerja bareng?', en: 'build together?' },
     body: {
-      id: 'Terbuka untuk kolaborasi pengembangan web, proyek lepas, atau ngobrol teknis seputar Laravel, Vue 3, dan Astro.',
-      en: 'Open to web development collaborations, freelance projects, or technical discussions around Laravel, Vue 3, and Astro.',
+      id: 'Terbuka untuk kerja remote full time, kolaborasi pengembangan web, atau diskusi teknis seputar Laravel, Next.js, React, dan Vue.js.',
+      en: 'Open to full time remote roles, web development collaborations, or technical discussions around Laravel, Next.js, React, and Vue.js.',
     },
     footerRights: {
       id: 'Dibangun pakai Astro & Tailwind CSS.',
@@ -142,7 +189,41 @@ export const ui = {
   },
 };
 
-export interface ProjectItem {
+export interface FeaturedProject {
+  id: string;
+  num: string;
+  title: string;
+  category: BiString;
+  description: BiString;
+  tags: string[];
+}
+
+export const featuredProjects: FeaturedProject[] = [
+  {
+    id: 'kadev-academy',
+    num: '01',
+    title: 'Kadev Academy',
+    category: { id: 'Platform Kursus Online', en: 'Online Course Platform' },
+    description: {
+      id: 'Platform kursus personal branding fullstack dengan halaman member, panel admin, dan integrasi pembayaran Midtrans.',
+      en: 'Fullstack personal branding online course platform with member pages, an admin panel, and Midtrans payment integration.',
+    },
+    tags: ['Laravel', 'Tailwind CSS', 'MySQL', 'Midtrans'],
+  },
+  {
+    id: 'ai-automation-bot',
+    num: '02',
+    title: 'Bot Otomasi AI (Discord & WhatsApp)',
+    category: { id: 'Bot Otomasi', en: 'Automation Bot' },
+    description: {
+      id: 'Bot pesan otomatis terhubung ke AI API untuk balasan otomatis dan membantu kerja harian.',
+      en: 'Automated messaging bot connected to AI APIs for auto replies and daily workflow assistance.',
+    },
+    tags: ['Node.js', 'JavaScript', 'REST API'],
+  },
+];
+
+export interface ArchivedProject {
   id: string;
   num: string;
   title: string;
@@ -156,10 +237,10 @@ export interface ProjectItem {
   linkLabel: BiString;
 }
 
-export const projects: ProjectItem[] = [
+export const archivedProjects: ArchivedProject[] = [
   {
     id: 'medtrack',
-    num: '01',
+    num: '03',
     title: 'MedTrack Clinic OS',
     category: { id: 'UI/UX & Kesehatan', en: 'UI/UX & Health' },
     year: '2024',
@@ -180,7 +261,7 @@ export const projects: ProjectItem[] = [
   },
   {
     id: 'toko-online',
-    num: '02',
+    num: '04',
     title: 'Toko Online',
     category: { id: 'Aplikasi Web', en: 'Web Application' },
     year: '2024',
@@ -201,7 +282,7 @@ export const projects: ProjectItem[] = [
   },
   {
     id: 'java-project',
-    num: '03',
+    num: '05',
     title: 'Java Geometric Calculator',
     category: { id: 'Aplikasi Desktop', en: 'Desktop App' },
     year: '2023',
@@ -222,50 +303,91 @@ export const projects: ProjectItem[] = [
   },
 ];
 
-export const experiences = [
+export interface ExperienceItem {
+  num: string;
+  period: BiString;
+  status?: BiString;
+  role: BiString;
+  org: string;
+  location: BiString;
+  highlights: BiString[];
+}
+
+export const experiences: ExperienceItem[] = [
   {
     num: '01',
-    period: { id: '2023 sampai sekarang', en: '2023 to present' } satisfies BiString,
+    period: { id: 'Mei 2024 sampai sekarang', en: 'May 2024 to present' },
+    status: {
+      id: 'Full Time (Nov 2024 sampai sekarang), direkrut dari Magang (Mei sampai Okt 2024)',
+      en: 'Full Time (Nov 2024 to present), hired from Internship (May to Oct 2024)',
+    },
     role: {
-      id: 'Full-Stack Web Developer & Tech Lead',
-      en: 'Full-Stack Web Developer & Tech Lead',
-    } satisfies BiString,
+      id: 'Software Engineer',
+      en: 'Software Engineer',
+    },
     org: 'SIDIGS',
-    location: { id: 'Lawang, Malang', en: 'Lawang, Malang, Indonesia' } satisfies BiString,
+    location: { id: 'Remote, Indonesia', en: 'Remote, Indonesia' },
     highlights: [
       {
-        id: 'Membangun dan merawat fitur web manajemen sekolah di beberapa repo Laravel dan Vue 3.',
-        en: 'Build and maintain school management features across Laravel and Vue 3 repositories.',
+        id: 'Ekosistem web manajemen sekolah multi aplikasi (Admin, CBT, Portal Siswa & Wali Murid, POS, CMS) memakai Laravel, Vue.js, Next.js, TypeScript, dan MySQL (1.300+ commit produksi).',
+        en: 'Multi app school management web ecosystem (Admin, CBT, Student & Parent Portal, POS, CMS) built with Laravel, Vue.js, Next.js, TypeScript, and MySQL (1,300+ production commits).',
       },
       {
-        id: 'Membuat REST API, migrasi database, dan merapikan query lambat agar aplikasi tetap nyaman dipakai sekolah.',
-        en: 'Write REST APIs, database migrations, and query fixes to keep the platform responsive for schools.',
+        id: 'Modul penerimaan siswa baru (SPMB): seleksi gelombang berbobot, rekap kuota, daftar ulang otomatis lewat scheduled command harian, serta ekspor Excel dan PDF.',
+        en: 'Student admissions module (SPMB): weighted wave selection, quota recaps, automated re-enrollment via daily scheduled commands, plus Excel and PDF exports.',
       },
       {
-        id: 'Review pull request, menjaga kerapian kode tim, dan membantu menyelesaikan task sprint sesuai target.',
-        en: 'Review pull requests, maintain codebase conventions, and help ship sprint tasks on schedule.',
+        id: 'Feature Test (termasuk pengecekan anti N+1) dan perbaikan MySQL lock wait timeout saat impor data siswa massal (Dapodik).',
+        en: 'Feature tests (including anti N+1 checks) and fixes for MySQL lock wait timeouts during bulk student data imports (Dapodik).',
       },
-    ] satisfies BiString[],
+      {
+        id: 'Fitur ujian daring (CBT): gambar dan rumus soal, pilih soal massal dari Bank Soal, serta cetak kartu ujian fisik (A6 dan CR80).',
+        en: 'Online exam features (CBT): question images and formulas, bulk selection from Question Bank, and printable physical exam cards (A6 and CR80).',
+      },
+      {
+        id: 'Transisi monolith ke microservice memakai Next.js dan PostgreSQL, serta mulai menangani perawatan aplikasi mobile Flutter.',
+        en: 'Transition from monolith to microservices using Next.js and PostgreSQL, alongside initial maintenance for Flutter mobile apps.',
+      },
+    ],
   },
   {
     num: '02',
-    period: { id: '2020 sampai 2023', en: '2020 to 2023' } satisfies BiString,
+    period: { id: '2022 sampai 2025', en: '2022 to 2025' },
     role: {
       id: 'Rekayasa Perangkat Lunak (RPL)',
       en: 'Software Engineering (RPL)',
-    } satisfies BiString,
+    },
     org: 'SMK Telkom Malang',
-    location: { id: 'Malang, Jawa Timur', en: 'Malang, East Java, Indonesia' } satisfies BiString,
+    location: { id: 'Malang, Indonesia', en: 'Malang, Indonesia' },
     highlights: [
       {
         id: 'Mempelajari dasar rekayasa perangkat lunak, pemrograman web, basis data relasional, dan OOP.',
         en: 'Studied software engineering fundamentals, web development, relational databases, and OOP.',
       },
       {
-        id: 'Mengerjakan beberapa proyek tugas akhir berupa aplikasi web dan software desktop.',
-        en: 'Completed capstone web applications and desktop software projects.',
+        id: 'Menyelesaikan uji kompetensi Full Stack Web Development dengan predikat Excellent.',
+        en: 'Completed the Full Stack Web Development competency assessment with an Excellent predicate.',
       },
-    ] satisfies BiString[],
+    ],
+  },
+  {
+    num: '03',
+    period: {
+      id: '4 sampai 12 Jan 2024 (Terbit 14 Feb 2024)',
+      en: 'Jan 4 to 12, 2024 (Issued Feb 14, 2024)',
+    },
+    role: {
+      id: 'WordPress Developer & Hosting (19 Jam)',
+      en: 'WordPress Developer & Hosting (19 Hours)',
+    },
+    org: 'Jagoan Hosting (Teaching Factory)',
+    location: { id: 'Malang, Indonesia', en: 'Malang, Indonesia' },
+    highlights: [
+      {
+        id: 'Program Teaching Factory mencakup panel web hosting, dasar WordPress, Elementor, UI/UX, dan optimasi WordPress.',
+        en: 'Teaching Factory program covering web hosting panels, WordPress basics, Elementor, UI/UX, and WordPress optimization.',
+      },
+    ],
   },
 ];
 
@@ -292,37 +414,19 @@ export const certificates: CertificateItem[] = [
     title: 'Full Stack Web Development',
     issuer: 'SMK Telkom Malang',
     date: { id: 'Okt 2024', en: 'Oct 2024' },
-    badge: { id: 'Predikat Excellent', en: 'Excellent Predicate' },
+    badge: {
+      id: 'Excellent · No. 1468/KUR/KL/TS-MLG/X/2024',
+      en: 'Excellent · No. 1468/KUR/KL/TS-MLG/X/2024',
+    },
     format: { id: 'PDF', en: 'PDF' },
     downloadUrl: '/certificates/smk-telkom-fullstack-web-dev.pdf',
     downloadName: 'radja-smk-telkom-fullstack-web-dev.pdf',
   },
   {
-    id: 'sekawan-media',
-    num: 'C02',
-    title: 'UKK Fullstack Developer',
-    issuer: 'PT Sekawan Media Informatika',
-    date: { id: '28 Nov 2024', en: 'Nov 28, 2024' },
-    badge: { id: 'Predikat Good', en: 'Good Predicate' },
-    format: { id: 'PDF', en: 'PDF' },
-    downloadUrl: '/certificates/sekawan-media-ukk-fullstack.pdf',
-    downloadName: 'radja-sekawan-media-ukk-fullstack.pdf',
-  },
-  {
-    id: 'jagoan-hosting',
-    num: 'C03',
-    title: 'WordPress Developer (Teaching Factory)',
-    issuer: 'Jagoan Hosting',
-    date: { id: '4 sampai 12 Jan 2024', en: 'Jan 4 to 12, 2024' },
-    format: { id: 'PDF', en: 'PDF' },
-    downloadUrl: '/certificates/jagoan-hosting-wordpress-tefa.pdf',
-    downloadName: 'radja-jagoan-hosting-wordpress-tefa.pdf',
-  },
-  {
     id: 'edusoft-b2',
-    num: 'C04',
+    num: 'C02',
     title: 'English Discoveries Intermediate 3',
-    issuer: 'Edusoft',
+    issuer: 'Edusoft Ltd. / ETS',
     date: { id: '2025', en: '2025' },
     badge: { id: 'CEFR B2 (Skor 82)', en: 'CEFR B2 (Score 82)' },
     format: { id: 'JPG (2 sisi)', en: 'JPG (2 sides)' },
@@ -343,6 +447,27 @@ export const certificates: CertificateItem[] = [
         alt: 'Edusoft English Discoveries Intermediate 3 CEFR B2 certificate back side',
       },
     ],
+  },
+  {
+    id: 'sekawan-media',
+    num: 'C03',
+    title: 'UKK Fullstack Developer',
+    issuer: 'PT Sekawan Media Informatika',
+    date: { id: 'Nov 2024', en: 'Nov 2024' },
+    badge: { id: 'Predikat Good', en: 'Good Predicate' },
+    format: { id: 'PDF', en: 'PDF' },
+    downloadUrl: '/certificates/sekawan-media-ukk-fullstack.pdf',
+    downloadName: 'radja-sekawan-media-ukk-fullstack.pdf',
+  },
+  {
+    id: 'jagoan-hosting',
+    num: 'C04',
+    title: 'WordPress Developer (Teaching Factory)',
+    issuer: 'Jagoan Hosting',
+    date: { id: '4 sampai 12 Jan 2024', en: 'Jan 4 to 12, 2024' },
+    format: { id: 'PDF', en: 'PDF' },
+    downloadUrl: '/certificates/jagoan-hosting-wordpress-tefa.pdf',
+    downloadName: 'radja-jagoan-hosting-wordpress-tefa.pdf',
   },
   {
     id: 'hub-lounge',
@@ -386,32 +511,26 @@ export const certificates: CertificateItem[] = [
 export const skillGroups = [
   {
     num: '01',
-    name: { id: 'Backend & Sistem', en: 'Backend & Systems' } satisfies BiString,
-    items: [
-      { name: 'PHP / Laravel', detail: { id: 'REST API, multi-tenant, queue', en: 'REST APIs, multi-tenant apps, queues' } },
-      { name: 'MySQL', detail: { id: 'Skema database, migrasi, query tuning', en: 'Schema design, migrations, query tuning' } },
-      { name: 'Node.js / Python', detail: { id: 'Script otomasi & CLI tools', en: 'Automation scripts & CLI tooling' } },
-      { name: 'Linux (CachyOS)', detail: { id: 'OS harian, Wayland, tuning sistem', en: 'Daily OS, Wayland, system tuning' } },
-    ],
+    name: { id: 'Bahasa Pemrograman', en: 'Languages' } satisfies BiString,
+    items: ['PHP', 'JavaScript (ES6+)', 'TypeScript', 'SQL', 'HTML5', 'CSS3'],
   },
   {
     num: '02',
-    name: { id: 'Frontend & Antarmuka', en: 'Frontend & Interfaces' } satisfies BiString,
-    items: [
-      { name: 'Vue.js 3', detail: { id: 'Composition API & UI reaktif', en: 'Composition API & reactive UI' } },
-      { name: 'Astro', detail: { id: 'Web statis ringan & optimasi WebP', en: 'Light static sites & WebP pipelines' } },
-      { name: 'Tailwind CSS', detail: { id: 'Utility styling & grid responsif', en: 'Utility styling & responsive grids' } },
-      { name: 'HTML / CSS / JS', detail: { id: 'Native web API & aksesibilitas', en: 'Native web APIs & accessibility' } },
-    ],
+    name: { id: 'Framework & Library', en: 'Frameworks & Libraries' } satisfies BiString,
+    items: ['Laravel', 'Next.js', 'React', 'Vue.js', 'Tailwind CSS', 'Flutter'],
   },
   {
     num: '03',
-    name: { id: 'Alur Kerja & Tooling', en: 'Workflow & Tooling' } satisfies BiString,
+    name: { id: 'Database, Tools & Environment', en: 'Databases, Tools & Environment' } satisfies BiString,
     items: [
-      { name: 'Neovim (NvChad)', detail: { id: 'Editor kode utama harian', en: 'Primary daily code editor' } },
-      { name: 'Git & GitHub', detail: { id: 'PR review, CI/CD Actions, rilis', en: 'PR reviews, CI/CD Actions, releases' } },
-      { name: 'Bruno / Postman', detail: { id: 'Pengujian API & QA', en: 'API testing & QA' } },
-      { name: 'Docker', detail: { id: 'Container lokal & deployment', en: 'Local containers & deployment' } },
+      'MySQL',
+      'PostgreSQL',
+      'Git',
+      'REST API',
+      'Midtrans Payment Gateway',
+      'Astro',
+      'Linux (CachyOS)',
+      'Neovim',
     ],
   },
 ];

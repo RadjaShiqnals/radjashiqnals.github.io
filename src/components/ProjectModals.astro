@@ -1,11 +1,11 @@
 ---
 import { X, ArrowUpRight } from '@lucide/astro';
 import { Image } from 'astro:assets';
-import { projects } from '../data/portfolio';
+import { archivedProjects } from '../data/portfolio';
 import BiText from './BiText.astro';
 ---
 
-{projects.map((project) => (
+{archivedProjects.map((project) => (
   <dialog
     id={`modal-project-${project.id}`}
     class="app-modal"
